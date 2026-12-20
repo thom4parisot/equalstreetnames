@@ -1,0 +1,66 @@
+nom_ban,adresses,verdict,personne,voie_osm_proche,distance_m,lat,lon,note
+Chemin de Sainte Catherine,7,à vérifier,F (sainte) ?,Montée Sainte-Catherine,57,44.73683,5.03114,OSM « Montée Sainte-Catherine » à 57 m : même voie ou voie distincte ?
+Place André Petit,8,à vérifier,M ? (à identifier),Place des Tilleuls,11,44.73427,5.00853,OSM « Place des Tilleuls » à 11 m (absente de la BAN) : ancien nom ?
+Rue des Trinitaires,6,à vérifier,,Rue des Religieuses Trinitaires,47,44.73164,5.02148,OSM « Rue des Religieuses Trinitaires » à 47 m : même rue ?
+Rue du Père Marc Castalan,10,à vérifier,,Impasse Jules Védrines,27,44.73347,5.01468,"OSM « Castelan », BAN « Castalan » : voir la plaque"
+Voie du Clos Saint Antoine,20,à vérifier,,Le Clos Saint-Antoine,16,44.72986,5.03601,OSM « Le Clos Saint-Antoine » à 16 m
+Allée de Chaumeane Est,10,absente d’OSM (ou tracée sans nom),,Route de Chomeane Ouest,152,44.72480,4.99503,
+Allée de Fontalis,20,absente d’OSM (ou tracée sans nom),,Impasse de Pierrefeu,15,44.73476,5.02248,
+Allée des Colombes,3,absente d’OSM (ou tracée sans nom),,Montée Saint-Antoine,25,44.72871,5.03230,
+Allée des Fleurs,28,absente d’OSM (ou tracée sans nom),,Rue Gustave Eiffel,71,44.73237,5.00891,
+Chemin d'Aouste sur Sye,3,absente d’OSM (ou tracée sans nom),,Rue du 19 Mars 1962,6,44.71628,5.04192,
+Chemin de Vaunaveys,22,absente d’OSM (ou tracée sans nom),,Montée de Fontalis,22,44.74169,5.02707,
+Chemin des Roches,7,absente d’OSM (ou tracée sans nom),,Chemin de Crête,21,44.73409,5.02648,
+Impasse Charabot,2,absente d’OSM (ou tracée sans nom),? (cf. Rue Charabot),Rue Charabot,19,44.72893,5.02107,
+Impasse Courre Commere,1,absente d’OSM (ou tracée sans nom),,Rue Courre Commère,4,44.72828,5.02344,
+Impasse de Chanterenard,4,absente d’OSM (ou tracée sans nom),,Chemins des Basses Sétérées,56,44.73007,5.03756,
+Impasse de Chauméane Est,2,absente d’OSM (ou tracée sans nom),,Chemin de la Digue de Mazorel,168,44.72840,4.99342,
+Impasse de l'Ancien Hôpital,2,absente d’OSM (ou tracée sans nom),,Rue Général Berlier,14,44.72806,5.02075,
+Impasse de la Digue,6,absente d’OSM (ou tracée sans nom),,Rue Driss Chraïbi,36,44.72843,4.99793,
+Impasse de la Source,4,absente d’OSM (ou tracée sans nom),,Rue Driss Chraïbi,52,44.72558,5.00790,
+Impasse de la Trinité,2,absente d’OSM (ou tracée sans nom),,Rue Rochefort,7,44.72920,5.02193,
+Impasse de Saint Ferréol,3,absente d’OSM (ou tracée sans nom),,Route de Die,21,44.72045,5.02770,
+Impasse Driss Chraibi,6,absente d’OSM (ou tracée sans nom),M (Q379960),Rue du Pin Argenté,40,44.72733,5.00337,
+Impasse du Clos Saint Antoine,8,absente d’OSM (ou tracée sans nom),,Le Clos Saint-Antoine,12,44.73030,5.03612,proche de « Le Clos Saint-Antoine »
+Impasse Hameau DEREVE,15,absente d’OSM (ou tracée sans nom),,Chemin du Grand Saint-Jean,31,44.73193,5.01203,
+Impasse Jules Ladoumegue,1,absente d’OSM (ou tracée sans nom),M (Q710790),Rue Jules Ladoumègue,6,44.72397,5.02212,
+Montée du Village,2,absente d’OSM (ou tracée sans nom),,Chemin d'Arbelet,79,44.74637,4.99276,
+Place Alexandre Soljenitsyne,3,absente d’OSM (ou tracée sans nom),M (Q34474),Esplanade Edmond Dupraz,21,44.73036,5.01589,
+Place Carcavel,1,absente d’OSM (ou tracée sans nom),,Rue Peyrière,8,44.72958,5.02590,
+Place de la Glaciere,1,absente d’OSM (ou tracée sans nom),,Rue des Oullières,7,44.72971,5.02638,
+Place du Champ de Mars,6,absente d’OSM (ou tracée sans nom),,Rue Jean Bouin,28,44.72507,5.02117,
+Quai Paul Laurent,2,absente d’OSM (ou tracée sans nom),M ? (à identifier),Quai Soubeyran,78,44.72253,5.03080,
+Route de Chabeuil,2,absente d’OSM (ou tracée sans nom),,Route de Saraillon,118,44.73910,5.00742,
+Route de Chauméane Est,6,absente d’OSM (ou tracée sans nom),,Route de Chomeane Ouest,54,44.72682,4.99386,
+Route de Valence,23,absente d’OSM (ou tracée sans nom),,Impasse Arbelet,92,44.74217,4.99711,
+Rue de la Couve,11,absente d’OSM (ou tracée sans nom),,Rue Driss Chraïbi,100,44.72499,5.00808,
+Rue de la Défarde,11,absente d’OSM (ou tracée sans nom),,Rue Driss Chraïbi,111,44.72511,5.00695,
+Rue des Frênes de la Lozière,6,absente d’OSM (ou tracée sans nom),,Rue Isaac Casaubon,19,44.72671,5.03721,
+Rue des Lauriers,4,absente d’OSM (ou tracée sans nom),,Rue des Lavandins,21,44.73350,5.00871,
+Rue du Picodon,4,absente d’OSM (ou tracée sans nom),,Rue Driss Chraïbi,129,44.72497,5.00741,
+Voie Hameau Saint Antoine,5,absente d’OSM (ou tracée sans nom),,Chemin Saint-Vincent,47,44.72764,5.03635,
+Voie Les Coteaux d'Herbemont,26,absente d’OSM (ou tracée sans nom),,Chemins des Basses Sétérées,33,44.73152,5.03639,
+Impasse Saint Fransois,3,coquille BAN,,Impasse Saint-François,1,44.72956,5.02514,OSM « Impasse Saint-François » est juste : signaler à la mairie
+Montée de la Chavalerie,17,coquille BAN,,Montée de la Chevalerie,10,44.71693,5.02423,OSM « Montée de la Chevalerie » : signaler à la mairie
+Route de Peyrembert,28,coquille BAN,,Route de Peyrambert,11,44.71788,5.01504,OSM « Route de Peyrambert » : signaler à la mairie
+Allée Félix Rozier,6,nom différent,M (Q3092600),Rue de Ponte San Nicolo,43,44.73600,5.00525,OSM « Allée Félix Rosier » (Rosier → Rozier)
+Avenue du Docteur Andre Ricateau,5,nom différent,,Avenue du Docteur Ricateau,17,44.72633,5.02812,OSM « Avenue du Docteur Ricateau »
+Chemin de Leyronat,20,nom différent,,Chemin de Leyronnat,17,44.71245,5.02709,OSM « Chemin de Leyronnat »
+Chemin des Basses Seterees,9,nom différent,,Chemins des Basses Sétérées,6,44.73330,5.03357,OSM « Chemins des Basses Sétérées » (pluriel fautif)
+Chemin des Moyennes Setérées,21,nom différent,,Chemins des Moyennes Sétérées,7,44.73450,5.03088,OSM « Chemins des Moyennes Sétérées » (pluriel fautif)
+Impasse des Rouges Gorges,5,nom différent,,Impasse des Rouge-Gorges,6,44.72794,5.03280,OSM « Impasse des Rouge-Gorges » (l’orthographe correcte est « Rouges-Gorges »)
+Impasse du Grand Saint Jean,8,nom différent,,Chemin du Grand-Saint-Jean,23,44.73056,5.01058,OSM « Chemin du Grand-Saint-Jean » (way 78260435) est sans doute cette impasse
+Impasse Joachim du Bellay,8,nom différent,M (Q18420),Impasse du Bellay,7,44.73009,5.03258,OSM « Impasse du Bellay »
+Lotissement de la Collinette,13,nom différent,,Allée de la Collinette,16,44.72310,5.01206,OSM « Allée de la Collinette »
+Place de la Halle au Blé,4,nom différent,,Place Halle aux Blés,4,44.72836,5.02079,OSM « Place Halle aux Blés »
+Place Digonnet,3,nom différent,,Place Général Digonnet,3,44.72797,5.02161,OSM « Place Général Digonnet »
+Place Docteur Maurice Rozier,2,nom différent,"M (Maurice Rozier, conseiller général 1971-1983)",Rue de la République,20,44.72835,5.02422,OSM « Place Docteur Rozier » (way 386765890)
+Route des Blaches,24,nom différent,,Routes des Blaches,18,44.71592,4.99957,OSM « Routes des Blaches » (pluriel fautif)
+Rue Docteur Alcide Maurin,24,nom différent,,Rue Alcide Maurin,7,44.73134,5.01960,OSM « Rue Alcide Maurin »
+Rue Guynemer,19,nom différent,,Rue Georges Guynemer,9,44.73431,5.01363,OSM « Rue Georges Guynemer »
+Rue Jean Claude Curnier,9,nom différent,,Rue Curnier,3,44.72820,5.02155,"OSM « Rue Curnier » ; voir aussi le lien Wikidata douteux"
+Rue Neuve Moutier,15,nom différent,,Rue Neuve Moutiers,5,44.72891,5.01966,OSM « Rue Neuve Moutiers »
+Rue Peyrolerie,9,nom différent,,Rue Peysson,3,44.72868,5.02355,OSM « Rue Peyrollerie »
+Rue Pierre Laurent Daly,10,nom différent,,Rue Daly,5,44.72853,5.01923,OSM « Rue Daly »
+Rue Roderies,7,nom différent,,Rue Roderie,2,44.72917,5.02476,OSM « Rue Roderie »
+Voie des Jardins d'Heloïse,23,nom différent,,Lotissement Les Jardins d'Héloïse,17,44.72723,5.00961,OSM « Lotissement Les Jardins d’Héloïse »

@@ -1,0 +1,14 @@
+SELECT ?p ?pLabel ?genreLabel ?naiss ?deces ?lien ?frwiki ?desc WHERE {
+  {
+    { ?p wdt:P19 wd:Q327259 . BIND("naissance" AS ?lien) }
+    UNION { ?p wdt:P20 wd:Q327259 . BIND("décès" AS ?lien) }
+    UNION { ?p wdt:P551 wd:Q327259 . BIND("résidence" AS ?lien) }
+    UNION { ?p wdt:P937 wd:Q327259 . BIND("lieu de travail" AS ?lien) }
+  }
+  OPTIONAL { ?p wdt:P21 ?genre }
+  OPTIONAL { ?p wdt:P569 ?n . BIND(YEAR(?n) AS ?naiss) }
+  OPTIONAL { ?p wdt:P570 ?d . BIND(YEAR(?d) AS ?deces) }
+  OPTIONAL { ?a schema:about ?p ; schema:isPartOf <https://fr.wikipedia.org/> ; schema:name ?frwiki }
+  OPTIONAL { ?p schema:description ?desc . FILTER(LANG(?desc) = "fr") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,mul,en". }
+}

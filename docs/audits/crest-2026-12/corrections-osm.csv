@@ -1,0 +1,57 @@
+priorite,voie,osm_ways,action,tag,valeur_actuelle,valeur_proposee,justification,effet_sur_les_stats
+1,Quai Henri Latune,11826176,retirer,name:etymology:wikidata,Q3300775,,"Q3300775 = Maurice Faure (1922-2014), élu du Lot : rien à voir avec Henri Latune. La config (M) prendra le relais.",aucun (reste M)
+1,Quai Maurice Faure,11826172 1113423977 1113423979,remplacer,name:etymology:wikidata,Q3300775,Q3300286,"Le quai honore très probablement Maurice Faure (1850-1919), sénateur de la Drôme, né et mort à Saillans",aucun (reste M)
+1,Rue Saint-François,318887846 318887849 318887851 1113714222 1113714223 1289735294 1456293508 1456293509,remplacer (si confirmé),name:etymology:wikidata,Q227292 (page d'homonymie),Q676555 (François d'Assise),"Une page d'homonymie n'est pas une personne : la rue compte comme « pas une personne » et écrase le M de la config. Couvent des Cordeliers (franciscains) tout proche : à confirmer.",« - » → M
+1,Impasse Saint-François,386767012,remplacer (si confirmé),name:etymology:wikidata,Q227292 (page d'homonymie),Q676555 (François d'Assise),Idem,« - » → M
+1,Rue des Frères Montgolfier,37544807 1288698557,remplacer,name:etymology:wikidata,Q193751 (duo de frères),Q2467332;Q3158089,"Un « duo » n'est pas une personne pour le script : la rue est comptée « - ». Avec les deux frères, elle devient M.",« - » → M
+1,Rue Charabot,727163453 727163454 727163455,retirer,name:etymology:wikidata,Q3059764,,"Eugène Charabot est un parfumeur et élu des Alpes-Maritimes ; tu as conclu en juin que la rue ne porte pas un nom de personne, mais le tag OSM est resté.",M → non classée
+1,Allée Arbelet,167063128,retirer + renommer,name:etymology:wikidata / name,Q15078915 / Allée Arbelet,(aucun) / Allée d'Arbelet,"BAN : « Allée d'Arbelet » et lieu-dit « Arbelet ». Paul Arbelet (romaniste) est né à Paris et mort dans la Nièvre, sans lien connu avec Crest.",M → non classée
+1,Impasse Arbelet,551981603,retirer,name:etymology:wikidata,Q15078915,,Idem (lieu-dit Arbelet),M → non classée
+1,Chemin Arbelet,556530360,retirer + renommer,name:etymology:wikidata / name,Q15078915 / Chemin Arbelet,(aucun) / Chemin d'Arbelet,"Idem ; OSM a déjà un « Chemin d'Arbelet » (186937522), comme la BAN",M → non classée
+1,Place Ferdinand Marie,386767018,retirer en attendant vérification,name:etymology:wikidata,Q60438,,"Q60438 = Ferdinand-Marie, prince-électeur de Bavière (1636-1679) : aucun lien connu avec Crest. Probablement une personnalité locale homonyme.",M → à classer après vérification
+2,Lotissement Les Jardins d'Héloïse,220110569 220110570 220110571,vérifier,name:etymology:wikidata,Q5656 (Héloïse d'Argenteuil),?,"Nom de lotissement (BAN « Voie des Jardins d'Heloïse ») : rien ne dit qu'il honore l'abbesse. Si c'est un nom commercial, retirer le tag.",F → non classée si retiré
+2,Rue Curnier,36398068,vérifier,name:etymology:wikidata,Q16026684 (Jean-Charles Curnier 1817-1863 né et mort à Valence),Q15967332 (Jean-Charles-Antoine Curnier 1751-1821 né à Crest) ?,"BAN : « Rue Jean Claude Curnier ». L'article Wikipédia de Crest cite Jean-Charles-Antoine Curnier, magistrat né à Crest, et son frère François-Théodore.",aucun (M)
+2,Avenue Jean Rabot,8021740 8021741 8021742 8021743 8021744 8021745 8021746 138394521 292007184 865696160 1445444218 1550984113,vérifier,name:etymology:wikidata,Q109037516,?,"Élément presque vide (mort en 1500, sans description) : vérifier qu'il s'agit bien de la bonne personne",aucun (M)
+2,Chemin de Saint-Ferréol,138394734,remplacer,name:etymology:wikidata,Q1408172 (page d'homonymie),"(aucun), name:etymology=lieu-dit Saint-Ferréol",Lieu-dit « Saint Ferreol » dans la BAN,aucun (reste « - »)
+2,Place Gatien Almoric,138392714,vérifier la plaque,name,Place Gatien Almoric,Place Gratien Almoric ?,"Wikidata (Q113382223) : « Gratien Almoric », écrivain occitan de Chabrillan. OSM et BAN écrivent « Gatien ».",aucun
+2,Pont Frédéric Mistral,8021747 8021748 8168503 222637543 222637544 638337087,ajouter,name:etymology:wikidata,,Q42596,Frédéric Mistral,non classée → M
+2,Impasse Montaigne,37544798,ajouter,name:etymology:wikidata,,Q41568,Michel de Montaigne,non classée → M
+2,Rue Daly,37544779,ajouter,name:etymology:wikidata,,Q55671624,"Pierre-Laurent Daly (1760-1814), industriel, mort à Crest. BAN : « Rue Pierre Laurent Daly »",aucun (M via config → Wikidata)
+2,Rue Roch Grivel,37545196 1288698540,ajouter,name:etymology:wikidata,,Q56809530,"Roch Grivel (1816-1888), poète, né et mort à Crest",aucun (M)
+2,Rue Joseph Grivel,36398063 1512245194,ajouter,name:etymology:wikidata,,Q120329744,"Joseph Grivel (1816-1880), poète, né à Crest",aucun (M)
+2,Rue Alcide Maurin,131472411,ajouter,name:etymology:wikidata,,Q55672743,"Alcide Maurin (1834-1918), médecin à Crest",aucun (M)
+2,Rue Justin Brun Durand,551511655,ajouter,name:etymology:wikidata,,Q55672275,"Justin Brun-Durand (1836-1910), historien, né et mort à Crest",aucun (M)
+2,Rue Gustave Bermond,36398104,ajouter,name:etymology:wikidata,,Q118442143,"Gustave Bermond (1840-1898), écrivain occitan né à Crest",aucun (M)
+2,Rue Joseph Richard,308144842,ajouter (si confirmé),name:etymology:wikidata,,Q29068827,"Joseph Antoine Richard (1734-1808), homme politique né et mort à Crest : probable, à confirmer",aucun (M)
+2,Avenue Félix Rozier,1230167127,ajouter,name:etymology:wikidata,,Q3092600,Tronçon oublié,aucun (tronçon)
+2,Allée André Lhote,308144858 308144860,ajouter,name:etymology:wikidata,,Q463065,Tronçons oubliés,aucun (tronçons)
+3,Montée Saint-Catherine,1420273579,renommer,name,Montée Saint-Catherine,Montée Sainte-Catherine,"Coquille : la même montée est comptée deux fois comme rue de femme. BAN : « Chemin de Sainte Catherine »",F compté en double → −1 F
+3,Chemin du Grand-Saint-Jean,78260435,renommer,name,Chemin du Grand-Saint-Jean,Impasse du Grand Saint-Jean,BAN : « Impasse du Grand Saint Jean » (8 adresses) à cet endroit,
+3,Montée de Guilamont,170461817,renommer,name,Montée de Guilamont,Montée Guillaumont,BAN : « Montée Guillaumont » ; coquille (un seul l),
+3,Montée de Guillaumont,324055919,renommer (plaque),name,Montée de Guillaumont,Montée Guillaumont,BAN : « Montée Guillaumont »,
+3,Allée Félix Rosier,167062778 1445447210,renommer,name,Allée Félix Rosier,Allée Félix Rozier,BAN : « Allée Félix Rozier » ; Wikidata : Félix Rozier,
+3,Place Docteur Rozier,386765890,renommer,name,Place Docteur Rozier,Place Docteur Maurice Rozier,"BAN ; il s'agit de Maurice Rozier (conseiller général 1971-1983), pas de Félix Rozier",
+3,Chemin de Chauffonde,188073079,harmoniser,name,Chemin de Chauffonde,Chemin de Chaufonde,Deux orthographes dans OSM ; lieu-dit BAN « Chaufonde »,
+3,Chemin des Sérérés,116518136 259248139 484801782 484801783 484811203 484811217,renommer,name,Chemin des Sérérés,Chemin des Sétérées,Coquille ; lieu-dit BAN « Les Seterees »,
+3,Chemins des Basses Sétérées,116518137,renommer,name,Chemins des Basses Sétérées,Chemin des Basses Sétérées,Pluriel fautif (BAN),
+3,Chemins des Moyennes Sétérées,476966600 476966601,renommer,name,Chemins des Moyennes Sétérées,Chemin des Moyennes Sétérées,Pluriel fautif (BAN),
+3,Routes des Blaches,38978430 761086473 761086474 1231693504 1231693505,renommer,name,Routes des Blaches,Route des Blaches,Pluriel fautif (BAN),
+3,Chemin des Rostagnon,653751331 1274496332 1274511774,harmoniser,name,Chemin des Rostagnon,Chemin de Rostagnon,"Deux variantes dans OSM ; la BAN a des lieux-dits « Rostanion Nord/Sud » : vérifier la plaque",
+3,Chemin de Leyronnat,138394735,vérifier la plaque,name,Chemin de Leyronnat,Chemin de Leyronat,BAN (20 adresses),
+3,Rue Neuve Moutiers,37544780,vérifier la plaque,name,Rue Neuve Moutiers,Rue Neuve Moutier,BAN,
+3,Rue Roderie,36398098 1511775265,vérifier la plaque,name,Rue Roderie,Rue Roderies,BAN,
+3,Rue Peyrollerie,333838626,vérifier la plaque,name,Rue Peyrollerie,Rue Peyrolerie,BAN,
+3,Place Halle aux Blés,37544775,vérifier la plaque,name,Place Halle aux Blés,Place de la Halle au Blé,BAN,
+3,Rue Alcide Maurin,131472411,vérifier la plaque,name,Rue Alcide Maurin,Rue Docteur Alcide Maurin,BAN,
+3,Avenue du Docteur Ricateau,11826173,vérifier la plaque,name,Avenue du Docteur Ricateau,Avenue du Docteur André Ricateau,BAN,
+3,Impasse du Bellay,308144814,vérifier la plaque,name,Impasse du Bellay,Impasse Joachim du Bellay,BAN,
+3,Rue Daly,37544779,vérifier la plaque,name,Rue Daly,Rue Pierre Laurent Daly,BAN,
+3,Rue Georges Guynemer,308144837,vérifier la plaque,name,Rue Georges Guynemer,Rue Guynemer,BAN,
+3,Place Général Digonnet,228908538,vérifier la plaque,name,Place Général Digonnet,Place Digonnet,BAN,
+3,Rue Curnier,36398068,vérifier la plaque,name,Rue Curnier,Rue Jean Claude Curnier,BAN,
+3,Route de Chomeane Ouest,865696057 865696099 865696100 865696101 1120941617,vérifier la plaque,name,Route de Chomeane Ouest,Route de Chauméane Ouest ?,La BAN écrit « Chauméane » pour les voies « Est »,
+3,Rue des Religieuses Trinitaires,131472408,vérifier,name,Rue des Religieuses Trinitaires,Rue des Trinitaires ?,BAN : « Rue des Trinitaires » (6 adresses à 47 m),
+4,Rue Henri Brunel,1462376722,identifier,,,,"Nom de personne absent de la BAN et de Wikidata ; ajouté en M dans le patch de config",non classée → M
+4,Quai Berangier de la Blache,308144861,identifier,,,,"Probablement une personne (même graphie dans la BAN) : à identifier",non classée → ?
+4,Impasse Chabrière,386767019 386767020 386767021,identifier,,,,"Probablement la maison Chabrières (prison de 1851) ou Maurice Chabrières (Rue Maurice Chabrières = M en config)",non classée → ?
+4,Rue Martelle / Impasse Martelle,37544783 37544784,identifier,,,,Nom de famille ou toponyme ? (BAN : « Rue Martelle »),non classée → ?

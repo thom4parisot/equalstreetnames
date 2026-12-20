@@ -1,0 +1,20 @@
+voie,genre_actuel,source,troncons_sans_genre,longueur_m,ou_corriger
+Avenue Adrien Fayolle,M,config,way/8020386 way/308144855,50,config.php (patch fourni)
+Avenue Félix Rozier,M,wikidata,way/1230167127,35,OSM : ajouter name:etymology:wikidata sur ces tronçons
+Avenue Henri Grand,M,config,way/8021733 way/8021734 way/1460207052,47,config.php (patch fourni)
+Avenue Agirond,M,config,way/8021749 way/638337089,64,config.php (patch fourni)
+Quai André Reynier,M,config,way/1301464578 way/1531353219,40,config.php (patch fourni)
+Rue Maurice Barral,M,config,way/8021750 way/8021751 way/638337088,55,config.php (patch fourni)
+Rue Joseph Grivel,M,config,way/1512245194,12,config.php (patch fourni)
+Rue Charabot,M,wikidata,way/36398087,3,OSM : ajouter name:etymology:wikidata sur ces tronçons
+Rue Roch Grivel,M,config,way/1288698540,5,config.php (patch fourni)
+Rue du Lieutenant Michel Prunet,M,config,way/1172466443,90,config.php (patch fourni)
+Chemin du Grand Saint-Jean,M,config,way/308144854 way/1172466429,90,config.php (patch fourni)
+Rue Léopold Bouvat,M,config,way/191212141 way/201418386 way/228979788 way/1495989289,311,config.php (patch fourni)
+Chemin Saint-Vincent,M,config,way/191212752 way/228979753,178,config.php (patch fourni)
+Chemin du Petit Saint-Jean,M,config,way/308144796,53,config.php (patch fourni)
+Chemin Berthe Jouvet,F,config,way/259248141 way/484801773 way/484801779 way/484801780 way/484807313 way/484807331 way/484807333 way/484807334 way/484807336 way/484807343,696,config.php (patch fourni)
+Allée André Lhote,M,wikidata,way/308144858 way/308144860,105,OSM : ajouter name:etymology:wikidata sur ces tronçons
+Rue André Mailhet,M,config,way/1288698553,20,config.php (patch fourni)
+Rue Saint-François,-,wikidata,way/318887846 way/318887849 way/1113714222 way/1113714223 way/1289735294,46,OSM : ajouter name:etymology:wikidata sur ces tronçons
+Avenue Charles Armorin,M,config,way/878639771 way/1117402133 way/1449976451,97,config.php (patch fourni)

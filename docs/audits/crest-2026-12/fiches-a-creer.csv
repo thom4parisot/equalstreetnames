@@ -1,0 +1,27 @@
+priorite,personne,genre,voie_a_crest,wikidata,wikipedia_fr,ce_que_l_on_sait,action_proposee,sources_a_consulter
+1,Berthe Jouvet,F,Chemin Berthe Jouvet (8 adresses),aucun,aucun,"Rien trouvé dans Wikidata ni dans l'article Wikipédia de Crest. C'est la seule femme de la config sans fiche.","Identifier la personne, créer l'élément Wikidata, puis ajouter name:etymology:wikidata sur les 11 tronçons","Délibération municipale de dénomination ; archives municipales ; presse locale"
+1,"Camille de Tertulle, marquise de La Baume-Pluvinel (1818-1888)",F,aucune,aucun,aucun,"Autrice de « Catherine Bouliane », citée dans l'article Wikipédia de Crest (famille Pluvinel)","Créer l'élément Wikidata. Article Wikipédia possible si l'on trouve des sources secondaires sur son œuvre. Nom à proposer pour une future voie","BnF / Gallica ; Brun-Durand, Dictionnaire biographique de la Drôme (1900-1901)"
+2,Nanny Adam (1861-1915),F,aucune,Q63456787,oui,"Peintre, née à Crest",Nom à proposer pour une future voie ou place,
+2,Anne Pierjean (1921-2003),F,aucune,Q2851233,oui,"Écrivaine jeunesse, morte à Crest où elle résidait",Nom à proposer pour une future voie ou place,
+2,Claude Pelletier-Pigot (1932-2008),F,aucune,Q2977934,oui,"Peintre, morte à Crest",Nom à proposer pour une future voie ou place,
+2,Caroline Sagot Duvauroux (1952-2024),F,aucune,Q6449089,oui,"Poète, morte à Crest",Nom à proposer pour une future voie ou place,
+3,Justin Brun-Durand (1836-1910),M,Rue Justin Brun Durand,Q55672275,aucun,"Historien, auteur du Dictionnaire topographique de la Drôme",Lier dans OSM. Bon candidat pour un article Wikipédia (œuvre de référence),Gallica ; BnF
+3,Gratien Almoric (1858-1945),M,Place Gatien Almoric,Q113382223,aucun,"Écrivain de langue occitane, Chabrillan",Article Wikipédia possible ; vérifier la graphie Gatien / Gratien,Félibrige ; CIRDOC
+3,Gustave Bermond (1840-1898),M,Rue Gustave Bermond,Q118442143,aucun,"Écrivain de langue occitane, né à Crest",Lier dans OSM ; compléter l'élément,CIRDOC
+3,Roch Grivel (1816-1888),M,Rue Roch Grivel,Q56809530,aucun,"Poète, né et mort à Crest",Lier dans OSM,
+3,Joseph Grivel (1816-1880),M,Rue Joseph Grivel,Q120329744,aucun,"Poète, né à Crest",Lier dans OSM,
+3,Alcide Maurin (1834-1918),M,Rue Alcide Maurin,Q55672743,aucun,"Médecin à Crest",Lier dans OSM,
+3,Pierre-Laurent Daly (1760-1814),M,Rue Daly,Q55671624,aucun,"Industriel et administrateur révolutionnaire",Lier dans OSM,
+3,Joseph Antoine Richard (1734-1808),M,Rue Joseph Richard ?,Q29068827,aucun,"Homme politique né et mort à Crest : correspondance probable, à confirmer",Confirmer puis lier,
+3,André Reynier,M,Quai et Impasse André Reynier,Q140588443 ?,aucun,"Un élément à ce nom existe mais il est vide (sans date ni description) : impossible de confirmer qu'il s'agit de lui",Vérifier ou créer l'élément,
+3,Georges Bovet,M,Rue Georges Bovet,Q63134315 ?,aucun,"Un architecte (1903-1980, né à Soyons, Ardèche) existe dans Wikidata : correspondance possible, non vérifiée",Vérifier,
+4,Adrien Fayolle,M,Avenue et Impasse Adrien Fayolle,aucun,aucun,"Maire de Crest de 1908 à 1920, industriel drapier (liste des maires, Wikipédia)",Créer l'élément Wikidata (P39 = maire de Crest),Archives municipales
+4,Jean-François Agirond,M,Avenue Agirond,aucun,aucun,"Maire de Crest de 1866 à 1870 (probablement lui)",Confirmer puis créer l'élément,
+4,Charles Armorin,M,Avenue Charles Armorin,aucun,aucun,"Maire de Crest de 1947 à 1971 ; fonds de la famille Armorin aux Archives départementales de la Drôme",Créer l'élément Wikidata,AD Drôme (fonds Armorin)
+4,Paul Pons,M,Rue Paul Pons,aucun,aucun,"Maire de Crest de 1898 à 1908",Créer l'élément Wikidata,
+4,Henri (Lombard-)Latune,M,Quai Henri Latune,aucun,aucun,"Famille d'industriels papetiers ; un « Lombard Latune » est maire de 1892 à 1898 : à confirmer",Identifier puis créer l'élément,
+4,Maurice Rozier,M,Place Docteur Maurice Rozier,aucun,aucun,"Médecin, conseiller général de la Drôme de 1971 à 1983",Créer l'élément Wikidata,
+4,Antoine Bouvier,M,Place Antoine Bouvier,aucun,aucun,"Instituteur républicain, actif dans les sociétés secrètes et l'insurrection de 1851, arrêté à Crest",Créer l'élément Wikidata,"Maitron ; Serre, 2003 (cité par Wikipédia)"
+4,David Rigaud,M,Rue David Rigaud,aucun,aucun,"Marchand et poète du XVIIe siècle (article Crest)",Créer l'élément Wikidata,
+4,André Ricateau,M,Avenue du Docteur Ricateau,aucun,aucun,Médecin,Identifier puis créer l'élément,
+4,"Autres noms de la config sans aucune information trouvée",M,"Henri Grand, Edmond Dupraz, Albert Argod, Ulysse Bouchet, Albert Fié, André Mailhet, Félix Perrier, Jean Rousset, Laurent Mognat, Léopold Bouvat, Maurice Barral, Maurice Chabrières, Peysson, Jullien, Colonel Odon, Docteur Scheffer, Lieutenant Michel Prunet, Père Marc Castelan, frères Marc et Jean-Marie Gamon, docteurs Louis et Frédéric Thiers, Henri Brunel, Paul Laurent, André Petit",aucun,aucun,"Louis Thiers (Q3263173, homme d'affaires né à Crest en 1910) n'est probablement pas le « docteur » de la rue","Créer les éléments au fil des découvertes","Délibérations de dénomination ; Mémoire des hommes (militaires morts pour la France) ; monuments aux morts"
