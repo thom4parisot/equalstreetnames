@@ -75,6 +75,8 @@ Le patch fait aussi le ménage :
 - il ajoute 3 voies de personnes non classées : Place Docteur Rozier, Rond-point des 3 Capitaines, Rue Henri Brunel ;
 - il exclut 5 voies hors commune ou qui ne sont pas des noms de rue : Terrain Moto Cross, La Vélo Drôme, et les bouts de Route de Grâne, Chemin de Sylvestre et Chemin des Limites.
 
+Le fichier [`config.php`](config.php) de ce dossier est la version corrigée, pour relecture seulement. Le diff par rapport à l'original (commit `1436ffa` de Crest) se lit dans le commit [`7790138`](https://github.com/thom4parisot/equalstreetnames/commit/7790138a5a1f9223cf7bc7eaf3125b087d4ed534).
+
 Pour l'appliquer, depuis le dépôt `equalstreetnames-crest` à jour :
 
 ```bash
